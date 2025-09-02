@@ -1,0 +1,38 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeBook", "src\GradeBook\GradeBook.csproj", "{2072DDF4-0325-B69A-52EC-F5E304E9434A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{EF76C53F-347B-4756-8689-F0B5082B4771}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradeBook.Tests", "test\GradeBook.Tests\GradeBook.Tests.csproj", "{B429DAAF-8C4F-46B0-8017-677FA856BE45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2072DDF4-0325-B69A-52EC-F5E304E9434A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2072DDF4-0325-B69A-52EC-F5E304E9434A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2072DDF4-0325-B69A-52EC-F5E304E9434A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2072DDF4-0325-B69A-52EC-F5E304E9434A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B429DAAF-8C4F-46B0-8017-677FA856BE45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B429DAAF-8C4F-46B0-8017-677FA856BE45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B429DAAF-8C4F-46B0-8017-677FA856BE45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B429DAAF-8C4F-46B0-8017-677FA856BE45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2072DDF4-0325-B69A-52EC-F5E304E9434A} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{B429DAAF-8C4F-46B0-8017-677FA856BE45} = {EF76C53F-347B-4756-8689-F0B5082B4771}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66573319-834A-4594-B0C5-1963ECC51098}
+	EndGlobalSection
+EndGlobal
